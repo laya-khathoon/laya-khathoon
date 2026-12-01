@@ -1,77 +1,44 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:F7EEDD,55:F0DCB8,100:E3C188&text=Laya%20Khathoon&fontColor=1A1A1A&fontSize=42&fontAlignY=36&desc=BTech%20Computer%20Science%20%2727%20%C2%B7%20AI%2FML%20builder%20%C2%B7%20every%20project%20ships%20a%20live%20demo&descColor=6B5636&descSize=16&descAlignY=58" width="100%"/>
+# Hi, I'm Laya Khathoon 👋
 
-<div align="center">
+Final-year B.Tech Computer Science student (class of 2027) building AI/ML and software projects. I like turning an idea into something people can actually open and use, so every project below ships with a live demo.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=B4632A&center=true&vCenter=true&width=680&lines=Pick+an+idea%2C+build+it%2C+ship+the+live+demo;RAG+chatbots%2C+churn+models%2C+neural+nets+from+scratch;Better+late+than+never%3A+started+building+in+final+year;GATE+2027+%C2%B7+internship+hunting+%C2%B7+committing+daily" alt="What I'm about"/>
+- 🔭 Working on **AgentForge**, a local AI agent with tools and an approval gate
+- 🛠️ Also building **MindScribe** (offline voice notes) and exploring **deepfake audio detection**
+- 📚 Preparing for **GATE 2027**
+- 💼 Open to **internships** and freelance work
+- 🌐 Portfolio: [laya-khathoon.github.io/portfolio](https://laya-khathoon.github.io/portfolio/)
 
-</div>
+## 🚀 Featured projects
 
-## ☕ About me
+| Project | Description | Stack | Links |
+| --- | --- | --- | --- |
+| **AgentForge** 🛠️ | Local-first AI agent that runs on your own machine. Nine tools (time, calculator, read-only file reader, unit conversion, date difference, percent change, word count, list notes, save note). It only saves a note after you type yes. 130+ tests. | Python, Ollama (llama3.2:3b) | [Repo](https://github.com/laya-khathoon/AgentForge) |
+| **FirstJob Agent** | Upload a resume, get matching internships with a fit score, apply links and a drafted application. | Python, Streamlit, Gemini | [Live demo](https://firstjob-agent.vercel.app/) |
+| **PageSage** | RAG chatbot: upload a PDF, ask questions, get answers with page sources. | React, FastAPI, LangChain, ChromaDB | [Live demo](https://rag-documentation-chatbot.vercel.app/) |
+| **Customer Churn Prediction** | Predicts which customers are likely to leave. | Python, XGBoost, scikit-learn | [Live demo](https://customer-churn-prediction-ashy.vercel.app/) |
+| **Student Performance Analysis** | Predicts student scores from study habits and background factors. | Python, scikit-learn, Streamlit | [Live demo](https://laya-student-performance.streamlit.app/) |
+| **Neural Network Studio** | A neural network written from scratch (forward prop, backprop, gradient descent) with a playground app. | Python, NumPy, Streamlit | [Live demo](https://neuralnetwork-l4tpqwmfgvw2sgamrfhmu9.streamlit.app/) |
+| **Pharmacy Management System** | Group project: stock, suppliers, sales and billing. | Flask, MySQL, TiDB Cloud, Vercel | [Live demo](https://pharmacy-management-gray.vercel.app) |
+| **MindScribe** 🛠️ | Offline-first mobile app that turns voice notes into organized, searchable notes with on-device AI. In progress. | Expo, React Native | Repo only for now |
 
-I'm a **final-year BTech Computer Science student**, graduating in **2027**. I learn by building: I pick an idea, ship it, and put a live demo next to every project. Better late than never - I started building seriously in my final year, and I haven't stopped since.
+## 🧰 Tech stack
 
-- 📚 Preparing for **GATE 2027** and applying for **internships**
-- 🤖 Most of what I build is **AI/ML** - RAG chatbots, prediction models, a neural network written from scratch
-- 🌱 Currently finishing **MindScribe** (offline voice-notes app), building **AgentForge** (a local AI agent with 9 tools and a typed-yes approval gate before it saves anything), and exploring **deepfake audio detection**
+<p>
+<img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,flask,mysql,html,css,git,github,vscode&theme=light" alt="Skills"/>
+</p>
 
-- 🔁 Committing daily and learning in public
+**AI/ML:** XGBoost, scikit-learn, NumPy, LangChain, ChromaDB, Ollama, Gemini API
+**Apps and tools:** Streamlit, Expo / React Native, Vercel, Render
 
+## 📊 GitHub stats
 
+<p>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=laya-khathoon&theme=solarized_light" alt="GitHub stats"/>
+<img height="170" src="https://streak-stats.demolab.com?user=laya-khathoon&background=F7EEDD&border=E3C188&ring=B4632A&fire=B4632A&currStreakLabel=B4632A&sideLabels=1A1A1A&currStreakNum=1A1A1A&sideNums=1A1A1A&dates=8A7A60" alt="GitHub streak"/>
+</p>
 
-## 🚀 Things I've shipped
+## 📬 Get in touch
 
-| Project | What it does | Live demo |
-| --- | --- | --- |
-| **FirstJob Agent** - Internship Finder | Upload a resume, get matching internships with a fit score, apply links, and a drafted application. Python + Streamlit + Gemini. | [Try it](https://firstjob-agent.vercel.app/) |
-| **PageSage** - RAG Documentation Chatbot | Upload a PDF, ask questions, get answers with page sources. React + FastAPI + LangChain + ChromaDB. | [Try it](https://rag-documentation-chatbot.vercel.app/) |
-| **Customer Churn Prediction** | Predicts which customers are likely to leave, using XGBoost, with a live web app. | [Try it](https://customer-churn-prediction-ashy.vercel.app/) |
-| **Student Performance Analysis** | Analyzes and predicts student scores from study habits and background factors. | [Try it](https://laya-student-performance.streamlit.app/) |
-| **Pharmacy Management System** - group project | Flask + MySQL web app for pharmacy stock, suppliers, sales and billing, deployed on Vercel with a TiDB Cloud database. | [Try it](https://pharmacy-management-gray.vercel.app) |
-| **Neural Network Studio** | A neural network built from scratch in pure NumPy - forward prop, backprop, gradient descent - with a playground app. | [Try it](https://neuralnetwork-l4tpqwmfgvw2sgamrfhmu9.streamlit.app/) |
-| **MindScribe** 🛠️ | Offline-first mobile app that turns voice notes into organized, searchable notes with on-device AI (in progress). | Repo only for now |
-| **AgentForge** 🛠️ | Local-first AI agent in Python on an Ollama model (llama3.2:3b). Nine tools: time, calculator, read-only file reader, unit convert, date difference, percent change, word count, list notes, save note. It only saves a note after you type yes. 130+ tests (in progress). | [Repo](https://github.com/laya-khathoon/AgentForge) |
-
-## 📊 GitHub in numbers
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=laya-khathoon&theme=solarized_light" alt="Laya's GitHub stats"/>
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=laya-khathoon&theme=solarized_light" alt="Repos per language"/>
-
-<img src="https://streak-stats.demolab.com?user=laya-khathoon&background=F7EEDD&border=E3C188&ring=B4632A&fire=B4632A&currStreakLabel=B4632A&sideLabels=1A1A1A&currStreakNum=1A1A1A&sideNums=1A1A1A&dates=8A7A60" alt="GitHub streak"/>
-
-</div>
-
-## 🐍 My contribution snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/laya-khathoon/laya-khathoon/output/github-contribution-grid-snake.svg" alt="A snake eating my GitHub contribution graph"/>
-
-</div>
-
-_It grows a little longer every day I commit._
-
-## 🧰 Toolbox
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,html,css,git,github,vscode&theme=light" alt="Skills"/>
-
-</div>
-
-Also in the mix: **XGBoost · scikit-learn · NumPy · Streamlit · LangChain · ChromaDB · Expo / React Native**
-
-## 🌐 Find me
-
-<div align="center">
-
-<a href="https://laya-khathoon.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=githubpages&logoColor=F7EEDD" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/laya-khathoon-v-763189387"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:jannathlaya@gmail.com"><img src="https://img.shields.io/badge/Email-B4632A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=laya-khathoon&color=B4632A&style=flat&label=profile+views" alt="Profile views"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:E3C188,55:F0DCB8,100:F7EEDD" width="100%"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=githubpages&logoColor=F7EEDD)](https://laya-khathoon.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laya-khathoon-v-763189387)
+[![Email](https://img.shields.io/badge/Email-B4632A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jannathlaya@gmail.com)
