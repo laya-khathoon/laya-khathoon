@@ -6,7 +6,7 @@ Final-year B.Tech Computer Science student (class of 2027) building AI/ML and so
 - 🛠️ Also building **MindScribe** (offline voice notes) and exploring **deepfake audio detection**
 - 📚 Preparing for **GATE 2027**
 - 💼 Open to **internships** and freelance work
-- 🌐 Portfolio: [laya-khathoon.github.io/portfolio](https://laya-khathoon.github.io/portfolio/)
+
 
 ## 🚀 Featured projects
 
