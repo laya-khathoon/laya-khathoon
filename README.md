@@ -12,12 +12,12 @@ Final-year B.Tech Computer Science student (class of 2027) building AI/ML and so
 
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
-| **AgentForge** 🛠️ | Local-first AI agent that runs on your own machine. Nine tools (time, calculator, read-only file reader, unit conversion, date difference, percent change, word count, list notes, save note). It only saves a note after you type yes. 130+ tests. | Python, Ollama (llama3.2:3b) | [Repo](https://github.com/laya-khathoon/AgentForge) |
+| **AgentForge** 🛠️ | Local-first AI agent that runs on your own machine. Sixteen tools (time, calculator, read-only file reader, word count, unit conversion, date difference, percent change, stats, base conversion, JSON check, slugify, text hashing, URL parts, list notes, read note, save note). It only saves a note after you type yes. 270+ tests. | Python, Ollama (llama3.2:3b) | [Repo](https://github.com/laya-khathoon/AgentForge) |
 | **FirstJob Agent** | Upload a resume, get matching internships with a fit score, apply links and a drafted application. | Python, Streamlit, Gemini | [Live demo](https://firstjob-agent.vercel.app/) |
 | **PageSage** | RAG chatbot: upload a PDF, ask questions, get answers with page sources. | React, FastAPI, LangChain, ChromaDB | [Live demo](https://rag-documentation-chatbot.vercel.app/) |
 | **Customer Churn Prediction** | Predicts which customers are likely to leave. | Python, XGBoost, scikit-learn | [Live demo](https://customer-churn-prediction-ashy.vercel.app/) |
 | **Student Performance Analysis** | Predicts student scores from study habits and background factors. | Python, scikit-learn, Streamlit | [Live demo](https://laya-student-performance.streamlit.app/) |
-| **Neural Network Studio** | A neural network written from scratch (forward prop, backprop, gradient descent) with a playground app. | Python, NumPy, Streamlit | [Live demo](https://neuralnetwork-l4tpqwmfgvw2sgamrfhmu9.streamlit.app/) |
+| **Neural Network Studio** | A neural network written from scratch (forward prop, backprop, gradient descent) with a playground app that trains in your browser. | Python, NumPy, Streamlit, JavaScript | [Live demo](https://neural-network-studio.vercel.app/) |
 | **Pharmacy Management System** | Group project: stock, suppliers, sales and billing. | Flask, MySQL, TiDB Cloud, Vercel | [Live demo](https://pharmacy-management-gray.vercel.app) |
 | **MindScribe** 🛠️ | Offline-first mobile app that turns voice notes into organized, searchable notes with on-device AI. In progress. | Expo, React Native | Repo only for now |
 
