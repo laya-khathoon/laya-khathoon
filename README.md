@@ -19,6 +19,7 @@ Final-year B.Tech Computer Science student (class of 2027) building AI/ML and so
 | **Student Performance Analysis** | Predicts student scores from study habits and background factors. | Python, scikit-learn, Streamlit | [Live demo](https://laya-student-performance.streamlit.app/) |
 | **Neural Network Studio** | A neural network written from scratch (forward prop, backprop, gradient descent) with a playground app that trains in your browser. | Python, NumPy, Streamlit, JavaScript | [Live demo](https://neural-network-studio.vercel.app/) |
 | **Pharmacy Management System** | Group project: stock, suppliers, sales and billing. | Flask, MySQL, TiDB Cloud, Vercel | [Live demo](https://pharmacy-management-gray.vercel.app) |
+| **Layalabs Forge Agent** | A VS Code coding-agent extension whose agent loop runs on TrueForge, TrueFoundry's open-source harness. Reads a repo, plans a change, and shows every edit for approval before writing. Built for Forge-a-thon (Techfest 2026). | TypeScript, VS Code API, MCP, TrueForge | [Repo](https://github.com/laya-khathoon/layalabs-forge-agent) |
 | **MindScribe** 🛠️ | Offline-first mobile app that turns voice notes into organized, searchable notes with on-device AI. In progress. | Expo, React Native | Repo only for now |
 
 ## 🧰 Tech stack
