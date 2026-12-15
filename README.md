@@ -1,45 +1,48 @@
-# Hi, I'm Laya Khathoon 👋
+<div align="center">
+  <img src="assets/hero.svg" alt="Laya Khathoon - GitHub profile header" width="880" />
+</div>
 
-Final-year B.Tech Computer Science student (class of 2027) building AI/ML and software projects. I like turning an idea into something people can actually open and use, so every project below ships with a live demo.
+Final-year B.Tech Computer Science student (class of 2027) building AI/ML and software projects. I like turning an idea into something people can actually open and use, so the work below is either running live or open code you can run yourself.
 
-- 🔭 Working on **AgentForge**, a local AI agent with tools and an approval gate
-- 🛠️ Also building **MindScribe** (offline voice notes) and exploring **deepfake audio detection**
-- 📚 Preparing for **GATE 2027**
-- 💼 Open to **internships** and freelance work
+**Right now:** building **AgentForge**, a local AI agent with tools and an approval gate · finishing **MindScribe**, an offline voice-notes app · preparing for **GATE 2027** · open to **internships** and freelance work.
 
+<div align="center">
+  <img src="assets/stats.svg" alt="GitHub stats snapshot" width="880" />
+</div>
 
-## 🚀 Featured projects
+<div align="center">
+  <img src="assets/langs.svg" alt="Languages by bytes across my repositories" width="880" />
+</div>
 
-| Project | Description | Stack | Links |
+<div align="center">
+  <img src="assets/stack.svg" alt="Tech stack" width="880" />
+</div>
+
+<div align="center">
+  <img src="assets/streak.svg" alt="Contribution squares, 14 Dec 2025 to 15 Dec 2026" width="880" />
+</div>
+
+*The cards above are a snapshot taken on 15 December 2026, not live counters.*
+
+**AI/ML:** XGBoost, scikit-learn, NumPy, LangChain, ChromaDB, Ollama, Gemini API  
+**Apps and tools:** Streamlit, Expo / React Native, Vercel, Render, Git
+
+## Selected work
+
+| Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **AgentForge** 🛠️ | Local-first AI agent that runs on your own machine. Twenty-two tools (time, calculator, read-only file reader, word count, word frequency, unit conversion, date difference, date arithmetic, percent change, stats, base conversion, JSON check, slugify, Roman numerals, contact and link extraction, line sorting, text hashing, URL parts, IP check, list notes, read note, save note). It only saves a note after you type yes. 348 tests. | Python, Ollama (llama3.2:3b) | [Repo](https://github.com/laya-khathoon/AgentForge) |
-| **FirstJob Agent** | Upload a resume, get matching internships with a fit score, apply links and a drafted application. | Python, Streamlit, Gemini | [Live demo](https://firstjob-agent.vercel.app/) · [Code](https://github.com/laya-khathoon/firstjob-agent) |
-| **PageSage** | RAG chatbot: upload a PDF, ask questions, get answers with page sources. | React, FastAPI, LangChain, ChromaDB | [Live demo](https://rag-documentation-chatbot.vercel.app/) · [Code](https://github.com/laya-khathoon/rag-documentation-chatbot) |
-| **Customer Churn Prediction** | Predicts which customers are likely to leave. | Python, XGBoost, scikit-learn | [Live demo](https://customer-churn-prediction-ashy.vercel.app/) |
-| **Student Performance Analysis** | Predicts student scores from study habits and background factors. | Python, scikit-learn, Streamlit | [Live demo](https://laya-student-performance.streamlit.app/) |
-| **Neural Network Studio** | A neural network written from scratch (forward prop, backprop, gradient descent) with a playground app that trains in your browser. | Python, NumPy, Streamlit, JavaScript | [Live demo](https://neural-network-studio.vercel.app/) |
-| **Pharmacy Management System** | Group project: stock, suppliers, sales and billing. | Flask, MySQL, TiDB Cloud, Vercel | [Live demo](https://pharmacy-management-gray.vercel.app) |
-| **Layalabs Forge Agent** | A VS Code coding-agent extension whose agent loop runs on TrueForge, TrueFoundry's open-source harness. Reads a repo, plans a change, and shows every edit for approval before writing. Built for Forge-a-thon (Techfest 2026). | TypeScript, VS Code API, MCP, TrueForge | [Repo](https://github.com/laya-khathoon/layalabs-forge-agent) |
-| **MindScribe** 🛠️ | Offline-first mobile app that turns voice notes into organized, searchable notes with on-device AI. In progress: recording, playback, search and on-device Whisper transcription all work. | Expo, React Native, SQLite, whisper.rn | [Repo](https://github.com/laya-khathoon/MindScribe) |
+| **AgentForge** | Local-first AI agent that runs on your own machine: twenty-two tools, 368 tests, and a save step that waits for you to type yes. A hosted demo runs on Render; it sleeps when idle and is a build behind this repo. | Python, Ollama | [Code](https://github.com/laya-khathoon/AgentForge) · [Hosted demo](https://agentforge-3iiv.onrender.com) |
+| **FirstJob Agent** | Upload a resume, get matching internships with a fit score, apply links and a drafted application. | Python, Streamlit, Gemini | [Live](https://firstjob-agent.vercel.app/) · [Code](https://github.com/laya-khathoon/firstjob-agent) |
+| **PageSage** | RAG chatbot: upload a PDF, ask questions, get answers with page sources. | React, FastAPI, LangChain, ChromaDB | [Live](https://rag-documentation-chatbot.vercel.app/) · [Code](https://github.com/laya-khathoon/rag-documentation-chatbot) |
+| **Neural Network Studio** | A neural network written from scratch, with a playground that trains in your browser. | NumPy, JavaScript | [Live](https://neural-network-studio.vercel.app/) · [Code](https://github.com/laya-khathoon/NeuralNetwork) |
+| **Customer Churn Prediction** | Predicts which customers are likely to leave. | Python, XGBoost | [Live](https://customer-churn-prediction-ashy.vercel.app/) · [Code](https://github.com/laya-khathoon/customer-churn-prediction) |
+| **Pharmacy Management System** | Group project: stock, suppliers, sales and billing. | Flask, MySQL, TiDB, Vercel | [Live](https://pharmacy-management-gray.vercel.app) · [Code](https://github.com/laya-khathoon/PHARMACY-MANAGEMENT) |
+| **Student Performance Analysis** | Predicts student scores from study habits and background factors. | Python, scikit-learn, Streamlit | [Code](https://github.com/laya-khathoon/StudentPerformanceAnalysis) |
+| **MindScribe** | Offline-first app that turns voice notes into searchable notes with on-device AI. Recording, playback, search and transcription work. | Expo, React Native, SQLite | [Code](https://github.com/laya-khathoon/MindScribe) |
+| **Layalabs Forge Agent** | VS Code coding agent whose loop runs on TrueForge; every edit shown for approval before it writes. | TypeScript, MCP | [Code](https://github.com/laya-khathoon/layalabs-forge-agent) |
 
-## 🧰 Tech stack
+## Get in touch
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,ts,js,react,fastapi,flask,mysql,html,css,git,github,vscode&theme=light" alt="Skills"/>
-</p>
-
-**AI/ML:** XGBoost, scikit-learn, NumPy, LangChain, ChromaDB, Ollama, Gemini API
-**Apps and tools:** Streamlit, Expo / React Native, Vercel, Render
-
-## 📊 GitHub stats
-
-<p>
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=laya-khathoon&theme=solarized_light" alt="GitHub stats"/>
-<img height="170" src="https://streak-stats.demolab.com?user=laya-khathoon&background=F7EEDD&border=E3C188&ring=B4632A&fire=B4632A&currStreakLabel=B4632A&sideLabels=1A1A1A&currStreakNum=1A1A1A&sideNums=1A1A1A&dates=8A7A60" alt="GitHub streak"/>
-</p>
-
-## 📬 Get in touch
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A1A1A?style=for-the-badge&logo=githubpages&logoColor=F7EEDD)](https://laya-khathoon.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laya-khathoon-v-763189387)
-[![Email](https://img.shields.io/badge/Email-B4632A?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jannathlaya@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-17120F?style=for-the-badge&logo=githubpages&logoColor=D97742)](https://laya-khathoon.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-17120F?style=for-the-badge&logo=linkedin&logoColor=D97742)](https://www.linkedin.com/in/laya-khathoon-v-763189387)
+[![Email](https://img.shields.io/badge/Email-17120F?style=for-the-badge&logo=gmail&logoColor=D97742)](mailto:jannathlaya@gmail.com)
