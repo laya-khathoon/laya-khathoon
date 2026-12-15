@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" role="img">
+<rect x="0" y="0" width="880" height="150" rx="14" fill="#17120F"/>
+<rect x="0.5" y="0.5" width="879" height="149" rx="14" fill="none" stroke="#2E241D"/>
+<style>@keyframes pop{0%{opacity:0;transform:scale(.7)}100%{opacity:1;transform:scale(1)}}.t{transform-box:fill-box;transform-origin:center;animation:pop .4s ease-out both}</style>
+<rect x="34" y="30" width="6" height="6" fill="#D97742"/>
+<text x="48" y="37" fill="#A08D77" font-size="11" font-weight="600" letter-spacing="2.2">STACK</text>
+<line x1="34" y1="48" x2="846" y2="48" stroke="#2E241D"/>
+<rect class="t" x="58.75" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.05s"/>
+<rect class="t" x="58.75" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.05s"/>
+<text class="t" x="84.75" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.05s">PY</text>
+<text x="84.75" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">Python</text>
+<rect class="t" x="160.25" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.11s"/>
+<rect class="t" x="160.25" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.11s"/>
+<text class="t" x="186.25" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.11s">TS</text>
+<text x="186.25" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">TypeScript</text>
+<rect class="t" x="261.75" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.17s"/>
+<rect class="t" x="261.75" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.17s"/>
+<text class="t" x="287.75" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.17s">JS</text>
+<text x="287.75" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">JavaScript</text>
+<rect class="t" x="363.25" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.23s"/>
+<rect class="t" x="363.25" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.23s"/>
+<text class="t" x="389.25" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.23s">RE</text>
+<text x="389.25" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">React</text>
+<rect class="t" x="464.75" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.29s"/>
+<rect class="t" x="464.75" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.29s"/>
+<text class="t" x="490.75" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.29s">FA</text>
+<text x="490.75" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">FastAPI</text>
+<rect class="t" x="566.25" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.35s"/>
+<rect class="t" x="566.25" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.35s"/>
+<text class="t" x="592.25" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.35s">FL</text>
+<text x="592.25" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">Flask</text>
+<rect class="t" x="667.75" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.41s"/>
+<rect class="t" x="667.75" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.41s"/>
+<text class="t" x="693.75" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.41s">SQ</text>
+<text x="693.75" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">SQL</text>
+<rect class="t" x="769.25" y="66" width="52" height="52" rx="6" fill="#221A15" stroke="#2E241D" style="animation-delay:0.47s"/>
+<rect class="t" x="769.25" y="66" width="52" height="3" fill="#C2673A" style="animation-delay:0.47s"/>
+<text class="t" x="795.25" y="100" fill="#D97742" font-size="16" font-weight="700" letter-spacing="1" text-anchor="middle" style="animation-delay:0.47s">GT</text>
+<text x="795.25" y="138" fill="#A08D77" font-size="10.5" letter-spacing="0.8" text-anchor="middle">Git</text>
+</svg>
