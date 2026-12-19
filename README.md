@@ -31,7 +31,7 @@ Final-year B.Tech Computer Science student (class of 2027) building AI/ML and so
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **AgentForge** | Local-first AI agent that runs on your own machine: twenty-six tools, 422 tests, and a save step that waits for you to type yes. A hosted demo runs on Render; it sleeps when idle and is a build behind this repo. | Python, Ollama | [Code](https://github.com/laya-khathoon/AgentForge) · [Hosted demo](https://agentforge-3iiv.onrender.com) |
+| **AgentForge** | Local-first AI agent that runs on your own machine: thirty-one tools, 469 tests, and a save step that waits for you to type yes. A hosted demo runs on Render; it sleeps when idle and is a build behind this repo. | Python, Ollama | [Code](https://github.com/laya-khathoon/AgentForge) · [Hosted demo](https://agentforge-3iiv.onrender.com) |
 | **FirstJob Agent** | Upload a resume, get matching internships with a fit score, apply links and a drafted application. | Python, Streamlit, Gemini | [Live](https://firstjob-agent.vercel.app/) · [Code](https://github.com/laya-khathoon/firstjob-agent) |
 | **PageSage** | RAG chatbot: upload a PDF, ask questions, get answers with page sources. | React, FastAPI, LangChain, ChromaDB | [Live](https://rag-documentation-chatbot.vercel.app/) · [Code](https://github.com/laya-khathoon/rag-documentation-chatbot) |
 | **Neural Network Studio** | A neural network written from scratch, with a playground that trains in your browser. | NumPy, JavaScript | [Live](https://neural-network-studio.vercel.app/) · [Code](https://github.com/laya-khathoon/NeuralNetwork) |
